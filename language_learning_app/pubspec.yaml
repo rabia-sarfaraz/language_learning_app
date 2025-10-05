@@ -1,0 +1,42 @@
+name: language_learning_app
+description: "A modern AI-powered language learning app with chatbot, voice, and progress tracking."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Icons for iOS
+  cupertino_icons: ^1.0.8
+
+  # HTTP requests (for API & chatbot)
+  http: ^1.2.2
+
+  # Text-to-speech functionality
+  flutter_tts: ^3.8.3
+
+  # Local storage for progress, favorites, etc.
+  shared_preferences: ^2.3.3
+
+  # Beautiful modern fonts (auto loads from Google Fonts)
+  google_fonts: ^6.2.0
+
+  # Flutter animations (optional built-in use)
+  flutter_animate: ^4.5.0
+
+  # State management (optional, for future scaling)
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
